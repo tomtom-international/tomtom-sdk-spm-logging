@@ -11,7 +11,7 @@
 
 import PackageDescription
 
-let sdkVersion = "0.75.2"
+let sdkVersion = "0.75.3"
 
 let package = Package(
     name: "TomTomSDKLoggingFrameworks",
@@ -26,7 +26,7 @@ let package = Package(
 )
 
 let modules: [Module] = [
-    Module("TomTomSDKLogConfiguration", sha: "2cb8e03c967df247e378fdcb3d4a2f713cd026cc93667c88a554078a22ad1e95", version: "0.75.2", dependencies: [
+    Module("TomTomSDKLogConfiguration", sha: "09dd99c78df84ae8fdd324fcc91334c2db1fe862735f7e4e7bfdb10bf9455244", version: "0.75.3", dependencies: [
         .corePackageModule("TomTomSDKCommon"),
     ]),
 ]
