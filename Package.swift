@@ -11,12 +11,12 @@
 
 import PackageDescription
 
-let sdkVersion = "0.75.4"
+let sdkVersion = "0.76.1"
 
 let package = Package(
     name: "TomTomSDKLoggingFrameworks",
     defaultLocalization: "en",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [ /* products are set later */ ],
     dependencies: [
         .package(url: "https://github.com/tomtom-international/tomtom-sdk-spm-core", exact: Version(stringLiteral: sdkVersion)),
@@ -26,7 +26,7 @@ let package = Package(
 )
 
 let modules: [Module] = [
-    Module("TomTomSDKLogConfiguration", sha: "27e674325b5ee81b10e7866ec84430baffecf68b6768b748d8c8c6c8be816620", version: "0.75.4", dependencies: [
+    Module("TomTomSDKLogConfiguration", sha: "085cd5e29aff76f3722aa406537c5b3f3fd15f3ad4d48b275051a9d667a9becb", version: "0.76.1", dependencies: [
         .corePackageModule("TomTomSDKCommon"),
     ]),
 ]
